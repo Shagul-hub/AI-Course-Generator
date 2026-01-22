@@ -1,1 +1,1 @@
-# Ai-Course-Creator
+AI Course Generator is a smart web-based application that utilizes Artificial Intelligence to automatically create well-structured educational content for courses. AI Course Generator takes a simple topic of a course and develops a comprehensive learning material package with well-organized classes.
